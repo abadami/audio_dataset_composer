@@ -5,6 +5,9 @@ version = 4
 [[package]]
 name = "audio_dataset_composer"
 version = "0.1.0"
+dependencies = [
+ "file_data",
+]
 
 [[package]]
 name = "file_data"
